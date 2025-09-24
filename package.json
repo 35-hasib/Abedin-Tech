@@ -1,0 +1,33 @@
+{
+  "name": "social-media-scheduler",
+  "version": "1.0.0",
+  "description": "AI-powered social media scheduling and analytics platform",
+  "scripts": {
+    "start": "./start.sh",
+    "start:windows": "start.bat",
+    "backend": "cd backend && python main.py",
+    "frontend": "cd frontend && npm run dev",
+    "install:backend": "cd backend && pip install -r requirements.txt",
+    "install:frontend": "cd frontend && npm install",
+    "init:db": "cd backend && python init_db.py",
+    "build:frontend": "cd frontend && npm run build"
+  },
+  "keywords": [
+    "social-media",
+    "scheduler",
+    "ai",
+    "fastapi",
+    "nextjs",
+    "analytics"
+  ],
+  "author": "Abedin Tech",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/social-media-scheduler.git"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "python": ">=3.8.0"
+  }
+}
